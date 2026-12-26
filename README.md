@@ -33,3 +33,6 @@ tosslab/ holds the parked physics-lab app (stable, synthetic-validated). Main su
 ## AI disclosure
 Scaffold and docs assisted by AI; homography, solver, and uncertainty math implemented and understood by the student, who photographs real doors, validates, and narrates. Details: docs/ai_usage_disclosure.md.
 
+---
+
+Author: [Aarav Shah](https://github.com/aarav-shah2010) (`aarav-shah2010`)

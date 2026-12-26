@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ClearPath — Phone Photo ADA Door Checker</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="hero">
+<h1>ClearPath</h1>
+<p class="tag">Is this door open to everyone? One photo gives the answer in inches.</p>
+<p class="sub">For poll workers, students, and schools auditing doors against the ADA 32-inch standard. On-device. No uploads.</p>
+</header>
+<main>
+<section class="card">
+<h2>1. Load a door photo</h2>
+<p>Tape a letter-size sheet (8.5 x 11 in) flat on the door. Stand 6-10 ft back, straight on. Include the full door width.</p>
+<div class="row">
+<input type="file" id="fileInput" accept="image/*" />
+<button id="demoBtn">Load demo door (36.0 in, PASS)</button>
+</div>
+<canvas id="photo"></canvas>
+<p class="hint">Tip: flash off, paper flat and fully visible, camera at handle height.</p>
+</section>
+<section class="card">
+<h2>2. Tap the 4 paper corners</h2>
+<p>Tap in order: top-left, top-right, bottom-right, bottom-left of the sheet.</p>
+<div class="row"><button id="resetPaper">Reset corners</button><span id="paperOut" class="pill">0 / 4 corners</span></div>
+</section>
+<section class="card">
+<h2>3. Tap the two door jambs</h2>
+<p>Tap the narrowest left and right edges of the clear opening, at the same height.</p>
+<div class="row"><button id="resetJambs">Reset jambs</button><button id="measureBtn">Measure</button></div>
+<div id="results" class="results"><p>No measurement yet.</p></div>
+<canvas id="rectView"></canvas>
+</section>
+<section class="card">
+<h2>4. Route check + report</h2>
+<div class="row">
+<label>Route width (in, tape) <input type="number" id="routeIn" value="36" step="0.5" min="20" /></label>
+<label><input type="checkbox" id="thrBox" /> Threshold over 0.5 in?</label>
+<button id="reportBtn">Export report card</button>
+</div>
+<div id="report"></div>
+<h2>Why it matters</h2>
+<p>The ADA requires 32 in of clear door width, 36 in routes, 60 in turning space. DOJ voting-access surveys keep finding entrance barriers at polling places. A student audit team with phones can survey a whole school in an afternoon — ClearPath turns each photo into an honest measurement with error bars, not a guess.</p>
+<p class="labels">Measured = your taps mapped through the paper homography. Estimated = width with 95pct CI from tap jitter. Simulated = none. Demo door is synthetic and labeled.</p>
+</section>
+</main>
+<footer><p>ClearPath — student-built for the 2026 Congressional App Challenge (PA-17). On-device only.</p></footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

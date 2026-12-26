@@ -1,5 +1,8 @@
 # ClearPath — Is This Door Open to Everyone?
 
+> **Live Demo:** [aarav-clearpath.vercel.app](https://aarav-clearpath.vercel.app) — Live single-photo ADA doorway measurement app
+
+
 One photo of a door with a letter-size sheet taped on it becomes an honest inches measurement against the ADA 32-inch standard. Built for the 2026 Congressional App Challenge (PA-17).
 
 ## Run it (2 min)
